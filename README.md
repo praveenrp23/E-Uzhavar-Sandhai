@@ -66,7 +66,7 @@ E-Uzhavar-Sandhai/
 - [x] Build Hero and About sections
 - [x] Build User Portals section using semantic `<article>` cards
 - [x] Build Footer with contact details and quick links
-- [ ] Add Featured Fresh Produce section
+- [x] Add Featured Fresh Produce section
 
 ### Phase 2: CSS & JavaScript
 
