@@ -34,36 +34,51 @@
             <p>Register as a Farmer, Consumer, Bulk Buyer, or FPO to connect directly with the agricultural marketplace.
             </p>
             <form action="#" method="post">
-                <!--Full Name Field-->
-                <label for="full-name">Full Name:</label>
-                <input id="full-name" type="text" name="full-name" placeholder="Enter your full name" required>
-                <!--Phone Number Field-->
-                <label for="phone-number">Phone Number:</label>
-                <input id="phone-number" type="tel" name="phone-number" placeholder="Enter your 10-digit mobile number"
-                    required>
-                <!--District / Location Field-->
-                <label for="district">District/Location:</label>
-                <select id="district" name="district" required>
-                    <option value="">-- Select your District --</option>
-                    <option value="Dharmapuri">Dharmapuri</option>
-                    <option value="Salem">Salem</option>
-                    <option value="Namakal">Namakal</option>
-                    <option value="Tiruchirappalli">Tiruchirappalli</option>
-                    <option value="Karur">Karur</option>
-                </select>
-                <!--Role Selection (Dropdown)-->
-                <label for="role">I am registering as:</label>
-                <select id="role" name="role" required>
-                    <option value="">-- Select your role --</option>
-                    <option value="farmer">Farmer / விவசாயி</option>
-                    <option value="consumer">Consumer / நுகர்வோர்</option>
-                    <option value="bulk-buyer">Bulk Buyer / மொத்த கொள்முதல்</option>
-                    <option value="fpo">FPO / Farmer Producer Organisation</option>
-                </select>
-                <!--Produce or Inquiry Details (Textarea)-->
-                <label for="details">Produce details:</label>
-                <textarea id="details" name="details" rows="5"
-                    placeholder="e.g., I grow tomatoes and drumsticks / I Need bulk small onions daily for my restaurant..."></textarea>
+                <fieldset>
+                    <legend>Personal &amp; Location Details</legend>
+                    <!--Full Name Field-->
+                    <label for="full-name">Full Name:</label>
+                    <input id="full-name" type="text" name="full-name" placeholder="Enter your full name" required>
+                    <!--Phone Number Field-->
+                    <label for="phone-number">Phone Number:</label>
+                    <input id="phone-number" type="tel" name="phone-number"
+                        placeholder="Enter your 10-digit mobile number" required>
+                    <!--District / Location Field-->
+                    <label for="district">District/Location:</label>
+                    <select id="district" name="district" required>
+                        <option value="">-- Select your District --</option>
+                        <option value="Dharmapuri">Dharmapuri</option>
+                        <option value="Salem">Salem</option>
+                        <option value="Namakkal">Namakkal</option>
+                        <option value="Tiruchirappalli">Tiruchirappalli</option>
+                        <option value="Karur">Karur</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Marketplace Role &amp; Produce Details</legend>
+                    <!--Role Selection (Dropdown)-->
+                    <label for="role">I am registering as:</label>
+                    <select id="role" name="role" required>
+                        <option value="">-- Select your role --</option>
+                        <option value="farmer">Farmer / விவசாயி</option>
+                        <option value="consumer">Consumer / நுகர்வோர்</option>
+                        <option value="bulk-buyer">Bulk Buyer / மொத்த கொள்முதல்</option>
+                        <option value="fpo">FPO / Farmer Producer Organisation</option>
+                    </select>
+                    <!--Produce or Inquiry Details (Textarea)-->
+                    <label for="details">Produce details:</label>
+                    <textarea id="details" name="details" rows="5"
+                        placeholder="e.g., I grow tomatoes and drumsticks / I Need bulk small onions daily for my restaurant..."></textarea>
+                    <!--Preferred Contact Method-->
+                    <label for="contact-method">Preferred Contact Method:</label>
+                    <label for="contact-whatsapp">
+                        <input type="radio" id="contact-whatsapp" name="contact-method" value="whatsapp" checked>
+                        WhatsApp
+                    </label>
+                    <label for="contact-call">
+                        <input type="radio" id="contact-call" name="contact-method" value="phone-call"> Phone Call
+                    </label>
+                </fieldset>
                 <!--Agreement Checkbox-->
                 <label><input type="checkbox" name="agree" required> I agree to provide authentic agricultural
                     information and fair pricing.</label>
